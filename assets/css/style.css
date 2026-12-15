@@ -996,6 +996,23 @@ em { font-style: italic; }
   padding: 0;
   background: #f1efe9 !important;
 }
+.project-logo--lita {
+  background: #000 !important;
+  object-fit: contain !important;
+  padding: clamp(1.25rem, 4vw, 3.5rem) !important;
+}
+.project-wordmark {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: .1rem;
+  color: var(--clr-text);
+  background: var(--clr-surface-2);
+  font-family: var(--font-display);
+  line-height: 1;
+}
+.project-wordmark span { font-size: clamp(1.8rem, 4vw, 3rem); font-weight: 800; letter-spacing: .12em; }
+.project-wordmark small { font: 500 .58rem/1.5 var(--font-mono); letter-spacing: .38em; }
 .proj-img-inner.project-logo-frame {
   display: grid;
   place-items: center;
@@ -1008,7 +1025,7 @@ em { font-style: italic; }
   object-fit: contain;
   filter: none;
 }
-.proj-img-inner img.project-logo--jahiz { padding: clamp(4rem, 10vw, 8rem); }
+.proj-img-inner img.project-logo--jahiz { padding: clamp(3.5rem, 8vw, 7rem); }
 .proj-img-inner img.project-logo--merzouga { padding: clamp(4.5rem, 12vw, 9rem); }
 .proj-img-inner img.project-logo--eden { padding: clamp(5rem, 13vw, 10rem); }
 .proj-featured-img-wrap:hover .proj-img-inner img.project-logo {

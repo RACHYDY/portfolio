@@ -30,7 +30,6 @@ document.addEventListener('DOMContentLoaded', () => {
     form_intro: 'Prefer email? You can also reach me through the form below.',
     proj_desc_01: 'A website for a cleaning company in Kénitra, with clear service information and direct contact options.',
     proj_desc_02: 'A restaurant website with its menu and details for visitors planning a meal in Merzouga.',
-    proj_desc_03: 'A boutique hotel website featuring its rooms, gallery, and booking information.',
     proj_desc_04: 'A website for Centre Nour, presenting the center and its services.',
     proj_desc_05: 'A website for an accounting firm, with information for prospective clients.',
     proj_desc_06: 'An online storefront for AHR Collections.'
@@ -47,7 +46,6 @@ document.addEventListener('DOMContentLoaded', () => {
     form_intro: 'Vous pouvez aussi me contacter avec le formulaire ci-dessous.',
     proj_desc_01: 'Un site pour une entreprise de nettoyage à Kénitra, avec des services clairement présentés et un contact direct.',
     proj_desc_02: 'Un site de restaurant avec son menu et les informations utiles pour préparer une visite à Merzouga.',
-    proj_desc_03: 'Un site d’hôtel boutique présentant ses chambres, sa galerie et les informations de réservation.',
     proj_desc_04: 'Un site pour Centre Nour, qui présente le centre et ses services.',
     proj_desc_05: 'Un site pour un cabinet comptable, avec les informations utiles aux futurs clients.',
     proj_desc_06: 'Une boutique en ligne pour AHR Collections.'
@@ -64,7 +62,6 @@ document.addEventListener('DOMContentLoaded', () => {
     form_intro: 'يمكنك أيضاً مراسلتي عبر النموذج أدناه.',
     proj_desc_01: 'موقع لشركة تنظيف في القنيطرة، يعرض الخدمات بوضوح ويوفر وسائل مباشرة للتواصل.',
     proj_desc_02: 'موقع لمطعم يضم قائمة الطعام ومعلومات تساعد الزوار على التخطيط لزيارتهم في مرزوكة.',
-    proj_desc_03: 'موقع لفندق بوتيك يعرض الغرف والصور ومعلومات الحجز.',
     proj_desc_04: 'موقع لمركز نور للتعريف بالمركز وخدماته.',
     proj_desc_05: 'موقع لمكتب محاسبة يقدم معلومات للعملاء المحتملين.',
     proj_desc_06: 'متجر إلكتروني لمجموعة AHR Collections.'
